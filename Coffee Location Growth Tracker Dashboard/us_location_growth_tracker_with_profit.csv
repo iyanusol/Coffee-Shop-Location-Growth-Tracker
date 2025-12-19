@@ -1,0 +1,31 @@
+brand,store_number,store_name,ownership_type,street_address,city,state/province,country,longitude,latitude,favorite_drink,least_favorite_drink,customer_service_rating,male_orders,female_orders,total_revenue_usd,total_cost_usd,profit_usd,profit_margin_pct
+Starbucks,3513-125945,Safeway-Anchorage #1809,Licensed,5600 Debarr Rd Ste 9,Anchorage,AK,US,-149.78,61.21,Iced Coffee,Black Tea,3.7,47,57,143836,102888.56,40947.44,28.5
+Starbucks,74352-84449,Safeway-Anchorage #2628,Licensed,1725 Abbott Rd,Anchorage,AK,US,-149.84,61.14,Latte,Herbal Tea,3.7,92,67,174623,108393.8,66229.2,37.9
+Starbucks,12449-152385,Safeway - Anchorage #1813,Licensed,1501 Huffman Rd,Anchorage,AK,US,-149.85,61.11,Lemonade,Decaf Coffee,3.6,90,69,142583,104459.43,38123.57000000001,26.7
+Starbucks,24936-233524,100th & C St - Anchorage,Company Owned,"320 W. 100th Ave, 100, Southgate Shopping Ctr - Anchorage",Anchorage,AK,US,-149.89,61.13,Latte,Decaf Coffee,3.6,98,55,112987,76839.61,36147.39,32.0
+Starbucks,8973-85630,Old Seward & Diamond,Company Owned,1005 E Dimond Blvd,Anchorage,AK,US,-149.86,61.14,Iced Coffee,Black Tea,4.4,116,126,76491,48142.53,28348.47,37.1
+Starbucks,72788-84447,Fred Meyer - Anchorage #11,Licensed,1000 E Northern Lights Blvd,Anchorage,AK,US,-149.87,61.19,Iced Coffee,Black Tea,4.4,110,132,178037,98453.91,79583.09,44.7
+Starbucks,79549-106150,Safeway - Anchorage #520,Licensed,3101 PENLAND PKWY.,Anchorage,AK,US,-149.82,61.22,Lemonade,Espresso Shot,4.7,93,75,72899,51762.52,21136.480000000003,29.0
+Starbucks,75988-107245,ANC Main Terminal Ticketing,Licensed,"HMSHost, 500 West International Airport",Anchorage,AK,US,-149.98,61.18,Iced Coffee,Herbal Tea,4.1,57,112,156643,96315.93,60327.07000000001,38.5
+Starbucks,11426-99254,Tudor Rd and C Street,Company Owned,"110 W. Tudor Rd, E",Anchorage,AK,US,-149.88,61.18,Cold Brew,Decaf Coffee,4.9,98,99,50201,34076.58,16124.419999999998,32.1
+Starbucks,20349-108249,Fred Meyer-Anchorage East #18,Licensed,7701 Debarr Road,Anchorage,AK,US,-149.74,61.21,Cold Brew,Black Tea,4.5,100,123,165669,121125.95,44543.05,26.9
+Starbucks,74266-52019,Safeway-Anchorage #1817,Licensed,7731 E Northern Lights Blvd,Anchorage,AK,US,-149.74,61.2,Latte,Decaf Coffee,3.7,81,46,129035,74647.98,54387.020000000004,42.1
+Starbucks,72727-61659,Fred Meyer - Anchorage #656,Licensed,2300 Abbott Road,Anchorage,AK,US,-149.84,61.14,Cold Brew,Herbal Tea,4.6,56,44,79850,45602.17,34247.83,42.9
+Starbucks,76943-129964,Target Anchorage NE T-2371,Licensed,"1200 N Muldoon Rd, Suite F",Anchorage,AK,US,-149.74,61.23,Iced Coffee,Black Tea,3.9,97,132,141722,93531.12,48190.880000000005,34.0
+Starbucks,72784-33081,Fred Meyer - Anchorage (Dimond) #71,Licensed,2000 W Dimond Blvd,Anchorage,AK,US,-149.92,61.14,Lemonade,Energy Drink,4.4,91,67,56429,40806.62,15622.379999999997,27.7
+Starbucks,9622-85633,Tudor & Lake Otis- Anchorage,Company Owned,"2421 East Tudor Road, Suite 8",Anchorage,AK,US,-149.84,61.18,Iced Coffee,Energy Drink,4.0,44,128,176047,113489.11,62557.89,35.5
+Starbucks,75323-100264,Elmendorf AFB,Licensed,Bldg 5800 Westover Avenue,Anchorage,AK,US,-149.75,61.23,Cold Brew,Herbal Tea,4.3,92,69,156491,116090.83,40400.17,25.8
+Starbucks,79664-81037,Safeway-Anchorage #1812,Licensed,"4000 W Dimond Blvd, Anchorage Fifth Avenue",Anchorage,AK,US,-149.96,61.14,Latte,Herbal Tea,4.5,76,51,155642,88903.97,66738.03,42.9
+Teavana,28191-249962,Teavana - Anchorage Fifth Avenue,Company Owned,"320 West 5th Avenue, #D50A",Anchorage,AK,US,-149.89,61.22,Lemonade,Espresso Shot,4.6,110,97,79355,45391.33,33963.67,42.8
+Starbucks,3774-145044,Target Anchorage South T-2372,Licensed,150 W 100th Ave Suite A,Anchorage,AK,US,-149.88,61.13,Cold Brew,Decaf Coffee,4.8,107,71,56042,40818.55,15223.449999999997,27.2
+Starbucks,28028-249124,ANC - Baggage Claim,Licensed,5000 West International Rd,Anchorage,AK,US,-149.95,61.15,Latte,Espresso Shot,4.7,78,95,111966,71796.56,40169.44,35.9
+Starbucks,75697-94324,"ANC Anchorage S Dom, Term, Conc C",Licensed,5000 W Intl Airport Rd,Anchorage,AK,US,-149.98,61.17,Cold Brew,Espresso Shot,4.5,78,55,145199,99456.24,45742.759999999995,31.5
+Starbucks,74430-51979,Carrs-Anchorage #1805,Licensed,1650 W Northern Lights Blvd,Anchorage,AK,US,-149.92,61.19,Lemonade,Decaf Coffee,4.7,92,126,110305,76703.28,33601.72,30.5
+Starbucks,17941-159568,Tikahtnu Commons - Anchorage,Company Owned,"1142 N. Muldoon Road, 110, Anchorage 5th Ave Mall",Anchorage,AK,US,-149.74,61.23,Lemonade,Energy Drink,3.9,52,69,140179,90969.83,49209.17,35.1
+Starbucks,19819-178265,5th Avenue Mall - Level 2,Company Owned,"320 West 5th Avenue, 224",Anchorage,AK,US,-149.89,61.22,Matcha,Espresso Shot,3.6,105,90,129338,75343.52,53994.479999999996,41.7
+Starbucks,74265-64199,Safeway-Eagle River #1807,Licensed,11409 Business Blvd,Eagle River,AK,US,-149.57,61.32,Iced Coffee,Energy Drink,4.3,90,133,122818,83791.41,39026.59,31.8
+Starbucks,10126-97747,Eagle River,Company Owned,"16707 Coronado Road, 100",Eagle River,AK,US,-149.57,61.33,Iced Coffee,Black Tea,4.3,95,101,62021,40851.37,21169.629999999997,34.1
+Starbucks,72772-78880,Fred Meyer-Eagle River #668,Licensed,13401 Old Glenn Hwy,Eagle River,AK,US,-149.55,61.35,Lemonade,Espresso Shot,4.8,120,64,84587,47013.95,37573.05,44.4
+Starbucks,79719-100712,Safeway - Fairbanks #2754,Licensed,3627 Airport Way (405R),Fairbanks,AK,US,-147.81,64.84,Latte,Energy Drink,4.9,52,67,56578,34942.75,21635.25,38.2
+Starbucks,74452-94707,Safeway-Fairbanks #3410,Licensed,30 College Rd,Fairbanks,AK,US,-147.7,64.85,Latte,Espresso Shot,3.8,56,109,128316,76863.89,51452.11,40.1
+Starbucks,72709-33079,Fred Meyer-Fairbanks #485,Licensed,3755 Airport Way,Fairbanks,AK,US,-147.82,64.84,Iced Coffee,Espresso Shot,4.4,110,92,140557,99888.28,40668.72,28.9
